@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Formulário</title>
+    <title>Synapse Hex</title>
     <link rel="stylesheet" href="_css/style.css">
 </head>
 
@@ -12,51 +12,59 @@
     <header class="header1">
         <img class="logo" src="_images/Imagem2.png" alt="Logo da empresa">
         <h1>Synapse Hex</h1>
-        <ul class="ul1">
-            <li><a class="inicio" href="index.html">Início</a></li>
-            <li><a class="formulario" href="formularios.html">Formulários</a></li>
-        </ul>
+        <nav>
+            <ul class="ul1">
+                <li><a class="botao" href="index.html">Início</a></li>
+                <li><a class="botao" href="formularios.html">Formulários</a></li>
+            </ul>
+        </nav>
     </header>
     <div class="fundo">
         <main>
             <section class="formularioContato">
                 <div class="alinhaform">
                     <div class="form1">
-                <form action="" method="post" class="formContato">
-                    <legend>Formulário de Contato</legend>
-                    <br><br>
-                    <label for="nome">Nome completo:<input type="text" name="nome"></label>
-                    <br><br>
-                    <label for="email">E-mail:<input type="email" name="email"></label>
-                    <br><br>
-                    <label for="telefone">Telefone:<input type="tel" name="telefone"></label>
-                    <br><br>
-                    <label for="assunto">Assunto:<input type="text" name="assunto"></label>
-                    <br><br>
-                    <label for="mensagem">Mensagem:<input type="text" name="mensagem"></label>
-                    <br><br>
-                    <input type="submit" value="Enviar">
-                </form>
-                </div>
-                <div class="form2">
-                <form action="" method="post" class="formSolicServico">
-                    <legend>Solicitação de Serviço</legend>
-                    <br><br>
-                    <label for="nomeEmpresa">Nome da empresa solicitante:<input type="text" name="nomeEmpresa"></label>
-                    <br><br>
-                    <label for="nomeResp">Nome do responsável:<input type="text" name="NomeResp"></label>
-                    <br><br>
-                    <label for="emailContato">E-mail para contato:<input type="email" name="emailContato"></label>
-                    <br><br>
-                    <label for="telefone">Telefone:<input type="tel" name="telefone"></label>
-                    <br><br>
-                    <label for="tipoServico">Tipo de serviço desejado:<input type="text" name="tipoServico"></label>
-                    <br><br>
-                    <label for="descNecessidade">Descrição da necessidade:<input type="text" name="descNecessidade"></label>
-                    <br><br>
-                    <input type="submit" value="Enviar">
-                </div>
-                </form>
+                        <form action="" method="post" class="formContato">
+                            <legend>Formulário de Contato</legend>
+                            <br><br>
+                            <label for="nome">Nome completo:<input type="text" name="nome" id="nome"></label>
+                            <br><br>
+                            <label for="email">E-mail:<input type="email" name="email" id="email"></label>
+                            <br><br>
+                            <label for="telefone">Telefone:<input type="tel" name="telefone" id="telefone"></label>
+                            <br><br>
+                            <label for="assunto">Assunto:<input type="text" name="assunto" id="assunto"></label>
+                            <br><br>
+                            <label for="mensagem">Mensagem:<input type="text" name="mensagem" id="mensagem"></label>
+                            <br><br><br><br><br>
+                            <input type="submit" value="Enviar">
+                        </form>
+                    </div>
+                    <div class="form2">
+                        <form action="" method="post" class="formSolicServico">
+                            <legend>Solicitação de Serviço</legend>
+                            <br><br>
+                            <label for="nomeEmpresa">Nome da empresa solicitante:<input type="text" name="nomeEmpresa" id="nomeEmpresa"></label>
+                            <br><br>
+                            <label for="nomeResp">Nome do responsável:<input type="text" name="NomeResp" id="nomeResp"></label>
+                            <br><br>
+                            <label for="emailContato">E-mail para contato:<input type="email" name="emailContato" id="emailContato"></label>
+                            <br><br>
+                            <label for="telefone">Telefone:<input type="tel" name="telefone" idr="telefone"></label>
+                            <br><br>
+                            Tipo de serviço desejado:<br><select name="servDesejado">
+                            <option value="supTecnico">Suporte técnico e manutenção</option>
+                            <option value="infRedes">Infraestrutura de redes</option>
+                            <option value="segInformacao">Segurança da informação</option>
+                            <option value="consSistemas">Consultoria em sistemas</option>
+                            <option value="gestAmbienteTec">Gestão de ambientes tecnológicos</option>
+                            </select>
+                            <br><br>
+                            <label for="descNecessidade">Descrição da necessidade:<input type="text" name="descNecessidade" id="descNecessidade"></label>
+                            <br><br>
+                            <input type="submit" value="Enviar">
+                        </form>
+                    </div>
                 </div>
             </section>
         </main>

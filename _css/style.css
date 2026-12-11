@@ -23,6 +23,10 @@ li {
     margin-right: 20px;
 }
 
+nav {
+    margin-left: auto;
+}
+
 .formulario:hover {
     background-color: #6332d6;
 }
@@ -30,9 +34,7 @@ li {
 .inicio:hover {
     background-color: #6332d6;
 }
-nav {
-    margin-left: auto;
-}
+
 /* estiliza os 2 botôes do header */
 .botao {
     border: 2px solid #763bff;
@@ -202,19 +204,33 @@ footer {
 /* estiliza o primeiro formulario */
 .form1 {
     border: 1px solid #6332d6;
-    width: 400px;
+    width: 600px;
     background-color: #090014;
-    height: 377px;
+    height: auto;
+    font-size: 24px;
+    border-radius: 5px;
+    padding: 7px;
 }
 
 
 input[type=submit] {
     width: 20%;
     color: black;
+    height: 30px;
 }
 
+select{
+    color: black;
+}
+
+input[type=submit]:hover {
+    background-color: rgba(128, 128, 128, 0.877);
+    border: none;
+}
+
+
 input {
-    width: 98%;
+    width: 98.5%;
     border-radius: 5px;
 }
 
@@ -224,8 +240,11 @@ legend {
 
 /* estiliza o segundo formulario */
 .form2 {
-    flex-direction: column;
     border: 1px solid #6332d6;
-    width: 400px;
+    width: 600px;
     background-color: #090014;
+    height: auto;
+    font-size: 24px;
+    border-radius: 5px;
+    padding: 7px;
 }
