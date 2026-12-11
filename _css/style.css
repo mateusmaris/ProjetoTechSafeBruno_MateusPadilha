@@ -15,11 +15,12 @@ hr {
 li {
     list-style: none;
 }
+
 /* organiza os 2 botôes do header */
 .ul1 {
     display: flex;
-    margin-left: 1400px;
     border-radius: 5px;
+    margin-right: 20px;
 }
 
 .formulario:hover {
@@ -28,6 +29,9 @@ li {
 
 .inicio:hover {
     background-color: #6332d6;
+}
+nav {
+    margin-left: auto;
 }
 /* estiliza os 2 botôes do header */
 .botao {
@@ -38,8 +42,10 @@ li {
     background-color: #8B5CF6;
     border-radius: 3px;
 }
+
 /* estiliza a logo utilizada no header */
 .logo {
+    margin-left: 25px;
     width: 65px;
     height: 65px;
     border-radius: 3px;
@@ -51,7 +57,14 @@ li {
     border: 3px solid #1f073d;
     background-color: #130229;
     align-items: center;
+    justify-content: end;
 }
+
+.esquerda {
+    gap: 20px;
+    align-items: center;
+}
+
 /* organiza o section de apresentação */
 .organizaApr {
     display: flex;
@@ -59,6 +72,7 @@ li {
     gap: 10px;
     text-align: center;
 }
+
 /* estizila os 3 blocos de apresentação */
 .descInst {
     border: 1px solid #261155;
@@ -71,6 +85,7 @@ li {
 .missaoProposito {
     border: 1px solid #261155;
 }
+
 /* /////////////////////////////////////// */
 .tituloempresa {
     text-align: center;
@@ -89,6 +104,7 @@ li {
 .titulo {
     font-size: 18px;
 }
+
 /* estiliza cada card do section card */
 .card1,
 .card2,
@@ -101,37 +117,47 @@ li {
     text-align: center;
     border-radius: 3px;
     background-color: #6d3ae4;
-    font-size: 17px;
+    font-size: 16.5px;
 }
+
+.hr1 {
+    border: solid 1px #261155;
+}
+
 /* organiza os cards */
 .card {
     display: flex;
-    justify-content: space-around;
+    justify-content: space-between;
     align-items: center;
     border-radius: 3px;
     height: 400px;
 }
+
 /* a imagem no fundo do site */
 .fundo {
     background-image: url(../_images/Imagem1.png);
 }
+
 /* estiliza as imagens da section atuacao */
 .imgatuacao {
     display: flex;
     width: 300px;
     height: 300px;
 }
+
 /* alinha as imagens */
 .alinhaimgatuacao {
     display: flex;
     justify-content: space-around;
 }
+
 /* alinha os cards abaixo das imagens */
 .cardsatuacao {
     display: flex;
     justify-content: space-around;
 }
-    /* estiliza os cards */
+
+/* estiliza os cards */
 .cardAtuacao1,
 .cardAtuacao2,
 .cardAtuacao3,
@@ -149,7 +175,7 @@ li {
     height: 600px;
 }
 
-/* alinha o footer*/
+/* alinha o */
 .organizafooter {
     display: flex;
     justify-content: space-around;
@@ -164,6 +190,7 @@ footer p {
 footer {
     background-color: #130229;
 }
+
 /* alinha os 2 formularios */
 .alinhaform {
     display: flex;
@@ -171,6 +198,7 @@ footer {
     align-items: center;
     height: 690px;
 }
+
 /* estiliza o primeiro formulario */
 .form1 {
     border: 1px solid #6332d6;
@@ -193,6 +221,7 @@ input {
 legend {
     font-size: 30px;
 }
+
 /* estiliza o segundo formulario */
 .form2 {
     flex-direction: column;
